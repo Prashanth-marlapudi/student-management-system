@@ -1,6 +1,3 @@
-# Student Management System
-# Beginner-friendly project using Python lists only.
-
 student_ids = []
 student_names = []
 student_ages = []
